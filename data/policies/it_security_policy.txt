@@ -1,0 +1,16 @@
+Acme Corp IT Security Policy (v4.1)
+
+1. Passwords
+Passwords must be at least 12 characters and changed every 90 days. Reusing the last 5 passwords is not allowed. Multi-factor authentication (MFA) is mandatory for all company systems. Passwords must never be shared or written down.
+
+2. Devices
+All company laptops use full-disk encryption and must be locked when unattended. Personal devices may access email only via the approved mobile app with MDM enrolled. USB storage devices are blocked by default.
+
+3. VPN
+VPN is required when accessing internal systems from outside the office. Use the company-approved GlobalConnect client. Split tunneling is disabled.
+
+4. Phishing and Incidents
+Suspicious emails must be reported using the Report Phishing button in Outlook or Gmail. If you clicked a suspicious link or lost a device, report it to the IT Security team immediately as a P1 incident. Do not wait.
+
+5. Software Installation
+Only software from the company Self-Service Portal may be installed. Other software requires an approved IT request and a security review.

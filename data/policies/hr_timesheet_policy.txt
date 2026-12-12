@@ -1,0 +1,13 @@
+Acme Corp Timesheet Policy (v1.4)
+
+1. Submission Deadline
+Timesheets must be submitted every week by Friday 5:00 PM local time. Late timesheets are escalated to the reporting manager.
+
+2. Standard Hours
+Standard working hours are 8 hours per day, 40 hours per week. Approved leave and public holidays count as 8 hours each.
+
+3. Project Codes
+Hours must be booked against valid project codes: Project Atlas, Project Orion, Internal Meetings, Support, Training, and Leave. Use Internal Meetings for company-wide meetings and Training for approved courses.
+
+4. Corrections
+Submitted timesheets cannot be edited. Corrections must be requested through the HR helpdesk before the monthly payroll cutoff on the 25th.

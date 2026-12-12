@@ -1,0 +1,19 @@
+Acme Corp HR Leave Policy (v3.2)
+
+1. Leave Types and Annual Entitlement
+Employees receive 12 days of Casual Leave, 8 days of Sick Leave and 20 days of Earned Leave per calendar year. Leave is credited on January 1st. New joiners receive a pro-rated entitlement.
+
+2. Applying for Leave
+Casual leave must be applied for at least 1 working day in advance. Earned leave of 3 or more days must be applied at least 7 working days in advance. Leave requests are routed to the employee's reporting manager for approval. Weekends and company holidays are not counted as leave days.
+
+3. Sick Leave
+Sick leave can be applied on the same day. A medical certificate is mandatory if sick leave exceeds 2 consecutive days. Medical or long-term illness cases should be discussed directly with HR.
+
+4. Carry Forward and Encashment
+Up to 10 days of Earned Leave can be carried forward to the next year. Casual leave and sick leave lapse on December 31st and cannot be carried forward or encashed. Earned leave above the carry-forward limit is encashed in the January payroll.
+
+5. Maternity, Paternity and Bereavement
+Maternity leave is 26 weeks paid. Paternity leave is 2 weeks paid and must be taken within 6 months of the birth. Bereavement leave is 5 days paid for immediate family. These are applied through HR directly, not through the self-service flow.
+
+6. Leave Without Pay
+When leave balance is exhausted, additional leave is treated as Leave Without Pay (LWP) and requires manager and HR approval.

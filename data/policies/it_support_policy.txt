@@ -1,0 +1,16 @@
+Acme Corp IT Support and Service Levels (v2.3)
+
+1. Support Channels
+IT issues are raised through the IT helpdesk ticketing system or the Aide assistant. Urgent outages can also be reported on the IT hotline, extension 1000.
+
+2. Priorities and Response Times
+P1 Critical (security incident, company-wide outage): response in 30 minutes. High (employee cannot work at all): response in 2 hours. Medium (degraded service such as VPN drops or slow laptop): response in 4 hours. Low (requests, licences, cosmetic issues): response in 2 business days.
+
+3. Hardware Refresh
+Laptops are refreshed every 3 years. Faulty hardware is replaced within 3 business days. Peripherals such as keyboards and mice can be requested through a Low priority ticket.
+
+4. Software and Licence Requests
+Standard software is available in the Self-Service Portal. Licence requests for paid tools such as IDEs or design software need manager approval and take up to 2 business days.
+
+5. Account Access
+Access to a system is granted on manager approval through an IT ticket. Account lockouts are fixed through the self-service password reset portal; if that fails, raise a High priority ticket.
